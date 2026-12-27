@@ -1,0 +1,22 @@
+# Binaries & build artifacts
+bin/
+*.exe
+*.out
+coverage.txt
+
+# Environment
+.env
+.env.local
+
+# Frontend
+web/node_modules/
+web/dist/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local planning notes
+SPEC.md
